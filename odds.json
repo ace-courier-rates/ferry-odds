@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T04:46:00Z",
+ "at": "2026-12-23T12:01:00Z",
  "risk": [
   {
    "route": "Powell River",
@@ -12,46 +12,46 @@
    "end": "2026-12-24T04:00:00Z"
   },
   {
-   "route": "Powell River",
-   "date": "2026-12-23",
-   "times": [
-    "3:15 pm",
-    "5:15 pm"
-   ],
-   "p": 41,
-   "end": "2026-12-24T00:00:00Z"
-  },
-  {
    "route": "Duke Point",
    "date": "2026-12-23",
    "times": [
     "5:45 pm",
     "8:15 pm"
    ],
-   "p": 30,
+   "p": 29,
    "end": "2026-12-24T04:00:00Z"
+  },
+  {
+   "route": "Powell River",
+   "date": "2026-12-23",
+   "times": [
+    "3:15 pm",
+    "5:15 pm"
+   ],
+   "p": 27,
+   "end": "2026-12-24T00:00:00Z"
   }
  ],
  "days": [
   {
    "date": "2026-12-23",
    "Powell River": 68,
-   "Duke Point": 30
+   "Duke Point": 29
   },
   {
    "date": "2026-12-24",
    "Powell River": 0,
-   "Duke Point": 0
+   "Duke Point": 1
   },
   {
    "date": "2026-12-25",
-   "Powell River": 5,
-   "Duke Point": 5
+   "Powell River": 1,
+   "Duke Point": 2
   },
   {
    "date": "2026-12-26",
-   "Powell River": null,
-   "Duke Point": null
+   "Powell River": 42,
+   "Duke Point": 19
   }
  ]
 }
